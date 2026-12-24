@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.kshnice7-hue/bybit-mcp-server",
+  "title": "Bybit Calc MCP Server",
+  "description": "Local Bybit futures calculators: liquidation price, trading fee, funding cost. No API key.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/kshnice7-hue/bybit-mcp-server",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "bybit-mcp-server",
+      "version": "0.1.0",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}

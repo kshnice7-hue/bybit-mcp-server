@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bybit-mcp-server"
+version = "0.1.0"
+description = "MCP server with local Bybit perpetual futures calculators: liquidation price, trading fee, funding cost. No account or API key required."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+keywords = ["mcp", "model-context-protocol", "bybit", "liquidation", "calculator", "funding-rate"]
+dependencies = []
+
+[project.scripts]
+bybit-mcp-server = "server:main"
+
+[tool.setuptools]
+py-modules = ["server"]
