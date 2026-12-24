@@ -39,7 +39,7 @@ python3 -m unittest
 
 Liquidation prices are approximations; actual exchange calculations include fees, funding accrual, and tiered maintenance margin, so real values will differ. This is a calculator, not financial advice. Cryptocurrency trading carries risk of loss of principal.
 
-Referral code: SOOP — the author may receive part of a referred user's trading fees as referral commission. 가상자산 투자는 원금 손실 위험이 있습니다.
+Sign up: https://partner.bybit.com/b/SOOP (referral code SOOP) — the author may receive part of a referred user's trading fees as referral commission. 가상자산 투자는 원금 손실 위험이 있습니다.
 
 ## License
 

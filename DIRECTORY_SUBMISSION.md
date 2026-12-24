@@ -8,7 +8,7 @@
 - 카테고리/태그: finance, trading, calculator, bybit, liquidation, funding-rate
 - 라이선스: MIT / 가격: 무료 / 전송 방식: stdio (로컬 실행)
 - 설치: 저장소 클론 후 MCP 클라이언트에서 `python3 server.py` 실행 (README 참조)
-- 설명 말미 고지 1회: 가입 시 코드 SOOP을 사용할 수 있으며, 저는 레퍼럴 수수료의 일부를 받습니다. 가상자산 파생상품은 원금 전액 손실 가능성이 있습니다.
+- 설명 말미 고지 1회: 가입: https://partner.bybit.com/b/SOOP (코드 SOOP), 저는, 저는 레퍼럴 수수료의 일부를 받습니다. 가상자산 파생상품은 원금 전액 손실 가능성이 있습니다.
 - 도구 출력에는 레퍼럴 코드가 들어가지 않습니다. 수익 보장·보너스 금액 표현 없음.
 
 ## Smithery (smithery.ai)
